@@ -1,0 +1,12 @@
+name = "klsposet"
+version = "0.1.0"
+defaultTargets = ["KLSposet"]
+packagesDir = "../.formalizer/lake-packages"
+
+[[lean_lib]]
+name = "KLSposet"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
