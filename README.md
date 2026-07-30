@@ -1,6 +1,6 @@
 # KLSposet
 
-Lean formalization of `poset.tex`, managed by latex-lean-formalizer.
+Lean formalization of the combinatorial parts of http://arxiv.org/abs/2607.26305.
 
 Under Instruction 0002, the active target is the manuscript's combinatorial
 theory of the finite sets `Z_ss`; statements specifically about
